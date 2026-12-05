@@ -36,7 +36,7 @@ The database context uses a local SQL Server connection string in `DataAccess/Ap
 ```text
 DataAccess/
 Enums/
-Html_pro/
+Design-Prototype/
 Migrations/
 Models/
 Online Store.csproj
@@ -48,5 +48,3 @@ README.md
 ## Contributing
 
 Issues and pull requests are welcome. Please describe the change and include steps to reproduce or verify it.
-
-
